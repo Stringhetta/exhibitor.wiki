@@ -38,7 +38,7 @@ No Expositor, o padrão Facade é usado para fornecer uma interface simplificada
 A classe DataBaseFacade atua como uma fachada que simplifica a interação com o banco de dados. Ela oculta detalhes complexos relacionados à conexão, consulta e desconexão do banco de dados, expondo métodos simples para os clientes que desejam realizar operações no banco de dados.
 
 **Padrão Strategy (Estratégia):**
-A ideia do padrão de projeto Strategy é permitir que você tenha várias estratégias diferentes para realizar a mesma ação (nesse caso, a busca de anúncios), e você pode escolher qual estratégia usar em tempo de execução. Outras estratégias podem ser criadas para buscar anúncios de maneiras diferentes, e você pode alternar entre essas estratégias conforme necessário. Isso proporciona flexibilidade e extensibilidade ao seu sistema.
+A ideia do padrão de projeto Strategy é permitir que você tenha várias estratégias diferentes para realizar a mesma ação (nesse caso, a busca de anúncios), você pode escolher qual estratégia usar em tempo de execução. Outras estratégias podem ser criadas para buscar anúncios de maneiras diferentes e você pode alternar entre essas estratégias conforme necessário. Isso proporciona flexibilidade e extensibilidade ao seu sistema.
 
 **Observer (Observador):**
 O padrão Observer é usado para criar um mecanismo de assinatura e notificação, onde um objeto (o "sujeito") mantém uma lista de objetos dependentes (os "observadores") que desejam ser notificados sempre que o estado do sujeito muda.

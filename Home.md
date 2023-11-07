@@ -69,6 +69,7 @@ public MessageData getMessageData(Long id) {
 				+ "where p.id = ?";
 
 **Builder:**
+
 		return new MessageData.Builder()
 							  .setUsername(userName)
 							  .setAdName(adName)

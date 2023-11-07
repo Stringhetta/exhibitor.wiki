@@ -2,7 +2,7 @@
 
 O Expositor é uma plataforma web desenvolvida em Java com o uso do Spring Framework, Hibernate, PostgreSQL, Thymeleaf e Bootstrap. A sua finalidade principal é permitir que os usuários registrem contas e, após o login, criem anúncios de produtos ou serviços que desejam vender. Outros usuários, podem visualizar estes anúncios.
 
-### ## # Funcionalidades do sistema:
+### **Funcionalidades do sistema:**
 
 **Registro e Login de Usuários:** Os usuários podem criar uma conta e fazer login no site, o que lhes permite acessar recursos adicionais, como a criação de anúncios.
 

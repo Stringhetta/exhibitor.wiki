@@ -14,7 +14,7 @@ O Expositor é uma plataforma web desenvolvida em Java com o uso do Spring Frame
 
 No geral, o sistema proporciona uma plataforma onde os usuários podem publicar anúncios de itens que desejam vender e onde outros usuários podem procurar e visualizar esses anúncios. Ele fornece uma maneira conveniente para as pessoas se conectarem e realizarem transações de compra e venda.
 
-A motivação para eu ter escolhido essa vertente de software foi por já ter trabalhado em um site de vendas.
+A motivação para eu ter escolhido essa vertente de software foi por já ter trabalhado em um site de vendas e por entender a importância desse tipo de aplicação para os usuários.
 
 ### Algumas prints do sistema:
 

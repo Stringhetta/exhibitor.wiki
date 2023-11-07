@@ -1,4 +1,4 @@
-### **1. Introdução**
+## **1. Introdução**
 
 O Expositor é uma plataforma web desenvolvida em Java com o uso do Spring Framework, Hibernate, PostgreSQL, Thymeleaf e Bootstrap. A sua finalidade principal é permitir que os usuários registrem contas e, após o login, criem anúncios de produtos ou serviços que desejam vender. Outros usuários, podem visualizar estes anúncios.
 
@@ -24,7 +24,7 @@ A motivação para eu ter escolhido essa vertente de software foi por já ter tr
 
 ![anuncios](https://github.com/Stringhetta/exhibitor/assets/79863298/5d18443f-0c01-48c7-8a76-f566b0a2250a)
 
-### **2. Padrões de Projeto**
+## **2. Padrões de Projeto**
 
 **Factory Pattern (Padrão Factory):**
 O padrão Factory é utilizado para criar objetos de uma família relacionada de classes sem especificar explicitamente a classe exata a ser instanciada. No Expositor, a classe WhatsAppURLFactory atua como uma fábrica para criar URLs do WhatsApp. Ela encapsula a lógica de criação do URL, incluindo a formatação do número de telefone e a codificação da mensagem dinâmica. A interface UrlMethods define os métodos necessários para criar o URL, e a classe concreta WhatsAppURLFactory implementa esses métodos. Isso permite que o código cliente crie URLs do WhatsApp sem precisar conhecer todos os detalhes da sua criação.
@@ -105,7 +105,7 @@ public class AdDisplay implements Observer {
    }
 }
 
-### **3. Princípios de Projeto**
+## **3. Princípios de Projeto**
 
 **The Single Responsibility Principle (SRP):**
 O princípio da Responsabilidade Única é aplicado em várias partes do projeto. Por exemplo, na classe DataBaseFacade, cada método (connect(), disconnect(), executeQuery()) tem uma única responsabilidade bem definida: conectar ao banco de dados, desconectar e executar consultas, respectivamente.
@@ -141,7 +141,7 @@ public class ProductService {
 		this.productRepository.save(product);
 	}
 
-### **4. Framework:**
+## **4. Framework:**
 O Spring Framework é amplamente utilizado na indústria de desenvolvimento de software Java e é conhecido por sua flexibilidade, escalabilidade e facilidade de manutenção. Ele é uma escolha popular para o desenvolvimento de aplicativos empresariais e oferece uma ampla variedade de recursos e extensões para atender a diferentes necessidades de desenvolvimento, foi escolhido pela facilidade de implementar um programa web.
 
 **Snippet do Framework:**
@@ -164,12 +164,12 @@ Curva de aprendizado íngreme para iniciantes.
 Pode ser excessivo para projetos simples.
 Requer configuração e pode complicar projetos pequenos.
 
-### **5. Conclusão:**
+## **5. Conclusão:**
 
 Foi bastante interessante criar algo realmente focado nas boas práticas e usando padrões de projetos para cada situação, é mais complicado seguir a risca, mas pretendo seguir aplicando tudo que aprendi nessa matéria, em todos os sistemas que eu colocar a mão, pois boas práticas, boa aplicação de padrãoes de projetos, definitivamente é algo necessário para um bom desenvolvedor, espero cada vez mais me tornar melhor nisso.
 
 **Dificuldades encontradas:**
 Tive algumas dificuldades na configuração e uso do Spring Framework e também no uso do Thymeleaf para front, mas depois que consegui compreender, fluiu melhor.
 
-### **6. Autores:**
+## **6. Autores:**
 Matheus Stringhetta 12111BSI246

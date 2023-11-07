@@ -10,7 +10,7 @@ O Expositor é uma plataforma web desenvolvida em Java com o uso do Spring Frame
 
 **Exibição de Anúncios:** Todos os usuários, podem navegar e visualizar os anúncios criados por outros usuários. Isso permite que as pessoas vejam os produtos ou serviços disponíveis na plataforma.
 
-**Integração com WhatsApp:** O sistema parece incluir uma funcionalidade que permite que os interessados em um anúncio entrem em contato facilmente com o criador do anúncio através do WhatsApp. Isso pode ser útil para facilitar as comunicações entre compradores e vendedores.
+**Integração com WhatsApp:** O sistema inclui uma funcionalidade que permite que os interessados em um anúncio entrem em contato facilmente com o criador do anúncio através do WhatsApp. Isso é uma ferramenta muito eficiente, uma vez que facilita as comunicações entre compradores e vendedores.
 
 No geral, o sistema proporciona uma plataforma onde os usuários podem publicar anúncios de itens que desejam vender e onde outros usuários podem procurar e visualizar esses anúncios. Ele fornece uma maneira conveniente para as pessoas se conectarem e realizarem transações de compra e venda.
 

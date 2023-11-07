@@ -6,7 +6,7 @@ O Expositor é uma plataforma web desenvolvida em Java com o uso do Spring Frame
 
 **Registro e Login de Usuários:** Os usuários podem criar uma conta e fazer login no site, o que lhes permite acessar recursos adicionais, como a criação de anúncios.
 
-**Criação de Anúncios:** Os usuários autenticados têm a capacidade de criar anúncios. Eles podem fornecer informações detalhadas sobre o item ou serviço que desejam vender, incluindo título, descrição, preço e informações de contato.
+**Criação de Anúncios:** Os usuários autenticados têm a capacidade de criar anúncios. Eles podem fornecer informações detalhadas sobre o item ou serviço que desejam vender, incluindo título, descrição, foto, preço e informações de contato.
 
 **Exibição de Anúncios:** Todos os usuários, podem navegar e visualizar os anúncios criados por outros usuários. Isso permite que as pessoas vejam os produtos ou serviços disponíveis na plataforma.
 

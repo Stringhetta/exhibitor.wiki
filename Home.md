@@ -56,6 +56,7 @@ Observer foi usado no Expositor para notificar os observadores, sempre que novos
 	}
 
 **Facade:**
+
 public MessageData getMessageData(Long id) {
 		
 		String userName="", adName="", phoneNumber="";
@@ -79,6 +80,7 @@ public MessageData getMessageData(Long id) {
 	}
 
 **Strategy:**
+
 public class MyAdsSearchStrategy implements AdsSearchStrategy {
    private ProductService productService;
    public MyAdsSearchStrategy(ProductService productService) {
@@ -91,6 +93,7 @@ public class MyAdsSearchStrategy implements AdsSearchStrategy {
 }
 
 **Observer:**
+
 package com.poo.exhibitor.observer;
 public class AdDisplay implements Observer {
    private String displayedAd;

@@ -33,7 +33,7 @@ O padrão Factory é utilizado para criar objetos de uma família relacionada de
 O padrão Builder é usado para criar objetos complexos, onde a construção do objeto envolve muitos parâmetros. No Expositor, MessageData representa os dados necessários para criar um link do WhatsApp, que inclui informações como o número de telefone, nome de usuário e nome do anúncio. Usando para construir objetos MessageData de forma fluente, permitindo que os campos sejam configurados individualmente através dos métodos setPhoneNumber, setUsername e setAdName. Uma vez que todos os campos necessários tenham sido definidos, o método build é chamado para criar uma instância imutável do objeto.
 
 **Facade Pattern (Padrão Facade):**
-É um padrão de projeto estrutural que fornece uma interface unificada e simplificada para um conjunto de interfaces em um subsistema mais amplo. Ele atua como uma "fachada" que oculta a complexidade do sistema subjacente, tornando mais fácil para os clientes interagirem com ele
+É um padrão de projeto estrutural que fornece uma interface unificada e simplificada para um conjunto de interfaces em um subsistema mais amplo. Ele atua como uma "fachada" que oculta a complexidade do sistema subjacente, tornando mais fácil para os clientes interagirem com ele.
 No Expositor, o padrão Facade é usado para fornecer uma interface simplificada para interagir com um banco de dados por meio do JDBC (Java Database Connectivity). 
 A classe DataBaseFacade atua como uma fachada que simplifica a interação com o banco de dados. Ela oculta detalhes complexos relacionados à conexão, consulta e desconexão do banco de dados, expondo métodos simples para os clientes que desejam realizar operações no banco de dados.
 

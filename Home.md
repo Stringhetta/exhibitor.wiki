@@ -81,33 +81,33 @@ public MessageData getMessageData(Long id) {
 
 **Strategy:**
 
-public class MyAdsSearchStrategy implements AdsSearchStrategy {
-   private ProductService productService;
-   public MyAdsSearchStrategy(ProductService productService) {
-       this.productService = productService;
-   }
-   @Override
-   public List<ProductModel> searchAds(Long userId) {
-       return productService.getMyAdsList(userId);
-   }
-}
+`public class MyAdsSearchStrategy implements AdsSearchStrategy {`
+   `private ProductService productService;`
+   `public MyAdsSearchStrategy(ProductService productService) {`
+       `this.productService = productService;`
+   `}`
+   `@Override`
+   `public List<ProductModel> searchAds(Long userId) {`
+       `return productService.getMyAdsList(userId);`
+   `}`
+`}`
 
 **Observer:**
 
-package com.poo.exhibitor.observer;
-public class AdDisplay implements Observer {
-   private String displayedAd;
-   public AdDisplay() {
-       displayedAd = "Nenhum anúncio disponível.";
-   }
-   @Override
-   public void update(String newAd) {
-       displayedAd = newAd;
-   }
-   public String getDisplayedAd() {
-       return displayedAd;
-   }
-}
+`package com.poo.exhibitor.observer;`
+`public class AdDisplay implements Observer {`
+   `private String displayedAd;`
+   `public AdDisplay() {`
+       `displayedAd = "Nenhum anúncio disponível.";`
+   `}`
+   `@Override`
+   `public void update(String newAd) {`
+       `displayedAd = newAd;`
+   `}`
+   `public String getDisplayedAd() {`
+       `return displayedAd;`
+   `}`
+`}`
 
 ## **3. Princípios de Projeto**
 
